@@ -2,7 +2,7 @@
 * No trabajan departamentos ________________ [1) especializados 2) de desarrollo] , sino un único equipo _______________. [1) multidisciplinario 2) multicultural]
 * Solapamiento de las ____________________. [1) tareas 2) fases del desarrollo 3) fases de la implementación]
 * No se parte de unos ____________________ [1) objetivos 2) requisitos detallados 3) resultados], sino de la visión del ______________ [1) equipo 2) desarrollo 3) resultado].
-* No se sigue un plan ____________________. [1) elaborado 2) ágil 3) pre-elaborado]
+* No se sigue un plan ____________________. [1) desarrallado 2) ágil 3) pre-elaborado]
 
 ### Resultado
 * No trabajan departamentos **especializados**, sino un único equipo **multidisciplinario**.
