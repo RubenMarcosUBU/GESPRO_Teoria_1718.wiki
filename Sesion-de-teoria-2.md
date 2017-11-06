@@ -1,9 +1,9 @@
 # Cuales de estos son objetivos de la gestión ágil que dan garantías a las demandas de la industría actual: 
- (Elija una o varias respuestas correctas):
-	1) Agilidad, capacidad de producir partes completas en poco tiempo.
-	2) El objetivo de su esfuerzo es mantener el cronograma, el presupuesto y los recursos.
-	3) Flexibilidad en el proyecto, adaptacion rápida a cambios.
-	4) Reducción del tiempo en la salida del mercado.
+ # (Elija una o varias respuestas correctas):
+	1)Agilidad, capacidad de producir partes completas en poco tiempo.
+	2)El objetivo de su esfuerzo es mantener el cronograma, el presupuesto y los recursos.
+	3)Flexibilidad en el proyecto, adaptacion rápida a cambios.
+	4)Reducción del tiempo en la salida del mercado.
 
  ## Respuesta:
 	1) Verdadera. En la gestión ágil se busca la rapidez en la producción en pocos intervalos de tiempo
@@ -40,27 +40,27 @@ D) falsa. El control sutil es una caracteristica del campo de scrum.
 
 # Relaciona las frases con el ciclo del desarrollo agil:
 
-*Determina las limitaciones impuestas por el entorno de negocio: desplegable: Concepto (No)
+* Determina las limitaciones impuestas por el entorno de negocio: desplegable: Concepto (No)
 									      Especulacion (Si)
 								              Revision(No)
 									      Cierre(No)
 
-*Equipo y usuarios revisan lo contruido asta el momento: desplegable: Exploracion(No)
+* Equipo y usuarios revisan lo contruido asta el momento: desplegable: Exploracion(No)
 							 	      Especulacion (No)
 								      Revision(Si)
 								      Cierre(No)
 
-*Crea la vision del producto y se determina el equipo que lo lleva acabo:desplegable: Concepto (Si)
+* Crea la vision del producto y se determina el equipo que lo lleva acabo:desplegable: Concepto (Si)
 									              Especulacion (No)
 								                      Revision(No)
 									              Exploracion(No)
 
-*Fase que se repite en cada interaccion:desplegable: Concepto (No)
+* Fase que se repite en cada interaccion:desplegable: Concepto (No)
 						     Especulacion (Si)
 						     Exploracion(No)
 						     Cierre(No)
 
-*Trabaja y opera con el producto real contrastando su alineacion con el objetivo:desplegable: Exploracion(No)
+* Trabaja y opera con el producto real contrastando su alineacion con el objetivo:desplegable: Exploracion(No)
 							 	      			      Especulacion (No)
 								      			      Revision(Si)
 								      			      Concepto (No)
