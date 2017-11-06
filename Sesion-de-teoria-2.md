@@ -1,5 +1,5 @@
 # Cuales de estos son objetivos de la gestión ágil que dan garantías a las demandas de la industría actual: 
- (Elija una o varias respuestas correctas)
+ (Elija una o varias respuestas correctas):
 	1) Agilidad, capacidad de producir partes completas en poco tiempo.
 	2) El objetivo de su esfuerzo es mantener el cronograma, el presupuesto y los recursos.
 	3) Flexibilidad en el proyecto, adaptacion rápida a cambios.
