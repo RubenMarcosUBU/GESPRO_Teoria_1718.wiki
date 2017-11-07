@@ -1,5 +1,5 @@
 # Que componentes pertenecen a los elementos que conforman el desarrollo SCRUM: 
- (Elija una o varias respuestas correctas)
+# (Elija una o varias respuestas correctas)
 	1)Pila de producto (product backlog), lista de requisitos del usuario que va evolucionando en el proyecto.
 	2)Incremento, resultado de cada sprint. 
 	3)Planificación del sprint, determina cuál va a ser el trabajo y los objetivos.
@@ -19,10 +19,10 @@
 	D) Seguimiento del sprint
 
 ## Respuesta:
-A) Falsa: esta fase no existe en ningun tipo de gestión.
-B) Verdadera: Esta fase determina cual va a ser el trabajoy cuales van a ser los objetivos
-C) Verdadera: En esta fase se analiza y revisa el incremento generado.
-D) Verdadera: Breve revision diaria en la que cada persona actualiza el tiempo pendiente
+ A)Falsa: esta fase no existe en ningun tipo de gestión.
+ B)Verdadera: Esta fase determina cual va a ser el trabajoy cuales van a ser los objetivos
+ C)Verdadera: En esta fase se analiza y revisa el incremento generado.
+ D)Verdadera: Breve revision diaria en la que cada persona actualiza el tiempo pendiente
 		de sus tareas. 
 
 
