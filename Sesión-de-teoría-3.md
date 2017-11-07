@@ -19,11 +19,10 @@
 	D) Seguimiento del sprint
 
 ## Respuesta:
- A)Falsa: esta fase no existe en ningun tipo de gestión.
- B)Verdadera: Esta fase determina cual va a ser el trabajoy cuales van a ser los objetivos
- C)Verdadera: En esta fase se analiza y revisa el incremento generado.
- D)Verdadera: Breve revision diaria en la que cada persona actualiza el tiempo pendiente
-		de sus tareas. 
+	A) Falsa: esta fase no existe en ningun tipo de gestión.
+	B) Verdadera: Esta fase determina cual va a ser el trabajoy cuales van a ser los objetivos
+	C) Verdadera: En esta fase se analiza y revisa el incremento generado.
+	D) Verdadera: Breve revision diaria en la que cada persona actualiza el tiempo pendientede sus tareas. 
 
 
 # Seleccione la respuesta correcta
@@ -49,8 +48,8 @@ La opción nº **2 Definición de requisitos detallados** no corresponde a Scrum
 
 ## Respuestas:
 
-a)Verdadera->orientado a las personas porque sigue un concepto de la necesidad del cliente.
+* a)Verdadera->orientado a las personas porque sigue un concepto de la necesidad del cliente.
   Verdadera->Los procesos porque esta orientado a las personas
-b)Verdadera->adaptable porque se adapta a las necesidades del cliente durante las iteraciones
+* b)Verdadera->adaptable porque se adapta a las necesidades del cliente durante las iteraciones
   Verdadera->Predictivo porque es antes adaptable
-c)Verdadera->Incremnetal porque se basa en iteraciones
+* c)Verdadera->Incremnetal porque se basa en iteraciones
