@@ -47,7 +47,7 @@
 	4)VERDADERA: Usar prácticas y tecnologías ágiles en el modelo es una responasbilidad de producción.
 
 
-#Asigna cada responsabilidad Scum Manager con su rol habitual:
+# Asigna cada responsabilidad Scum Manager con su rol habitual:
 	* Propietario 	Desplegable: 	Tecnologia ágil
 	del prodecto:			Producto
 					Garantia de funcionamiento en el proyecto	
