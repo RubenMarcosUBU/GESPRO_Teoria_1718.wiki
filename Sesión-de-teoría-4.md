@@ -1,4 +1,4 @@
-# Elige la respuesta verdadera:
+# Elige la respuesta verdadera :
 * a)Solamente el scrum manager conoce y comprende la visión del propietario del producto. 
 * b)Las auto-organización no es una responsabilidad de un equipo. 
 * c)Se recomienda un tamaño de equipo de más de 8 personas. 
