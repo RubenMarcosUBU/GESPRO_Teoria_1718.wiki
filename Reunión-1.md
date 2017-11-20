@@ -7,4 +7,6 @@ Hemos llegado a las siguientes conclusiones tras analizar lo realizado en las an
 
 * La manera de repartir y hacer los tipos de preguntas es correcta, ya que cada uno hacemos un tipo, y cuando están acabadas las ponemos todas en común con los demás compañeros.
 
-Firmado: El grupo
+Firmado: El grupo  
+  
+Como representante del grupo 4, considero que las medidas que han tomado para solucionar la errónea forma inicial de proceder, son adecuadas pues permiten a tdos los miembros del grupo tener una idea global del tema sin necesidad de invertir un excesivo tiempo leyéndolo entero.
