@@ -9,4 +9,5 @@ Hemos llegado a las siguientes conclusiones tras analizar lo realizado en las an
 
 Firmado: El grupo  
   
+## Evaluación de la Reunión 1
 Como representante del grupo 4, considero que las medidas que han tomado para solucionar la errónea forma inicial de proceder, son adecuadas pues permiten a tdos los miembros del grupo tener una idea global del tema sin necesidad de invertir un excesivo tiempo leyéndolo entero.
