@@ -30,4 +30,8 @@
 	<td>Feedback para el propietario, feedback para el Scrum Manager, convocatoria de reunion del siguiente sprint</td>
     
   </tr>
-</table>
+</table>  
+  
+Valoración:  
+1. La utilización de HTML les ha permitido conseguir un resultado visual igual al esperado.
+2. Consideramos que el ejercicio ha sido realizado de forma correcta, relacionando de forma adecuada las reuniones con sus respectivas entradas y salidas.
