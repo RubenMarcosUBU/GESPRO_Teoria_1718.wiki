@@ -1,1 +1,1 @@
-![sqweq](file:///C:/Users/usuario/Pictures/Camisetas/1420585418637.jpg)
+[[C:/Users/usuario/Pictures/Camisetas/1420585418637.jpg|ALT TEXT]]
